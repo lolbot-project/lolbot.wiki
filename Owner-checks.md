@@ -9,7 +9,7 @@ You can now simply use discord.py's internal owner checks:
 # hidden=True
 # to the bot.command coroutine
 @bot.command()
-# discord.py will fetch the owner from the config
+# fetches owner from application info
 @commands.is_owner()
 async def ownerexample(ctx):
   await ctx.send('henlo')
