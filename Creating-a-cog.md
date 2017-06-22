@@ -24,7 +24,7 @@ After that restart the bot and try running the `examplecmd` command. If it worke
 
 Some notable things:
 
-- If you use *bot*, you must use *self.bot* instead
+- If you use *bot*, you must use *self.bot* instead (exceptions: setup(), and init)
 
 - `@bot` must be changed to `@commands`
 
