@@ -17,7 +17,7 @@ def setup(bot):
 
 Create this as `cogs/example.py` and modify the `exts` part to look kinda like this:
 ```python
-exts = ['donate', 'fun', 'example, 'owner', 'stats', 'utility']
+exts = ['donate', 'fun', 'example', 'owner', 'stats', 'utility']
 ```
 
 After that restart the bot and try running the `examplecmd` command. If it worked, congrats!
