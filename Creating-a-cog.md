@@ -15,7 +15,7 @@ def setup(bot):
   bot.add_cog(ExampleCog(bot))
 ```
 
-Create this as `cogs/example.py` and modify the `exts` part to look kinda like this:
+Create this as `cogs/example.py` and modify the `exts` part in the `index.py` file to look kinda like this:
 ```python
 exts = ['donate', 'fun', 'example', 'owner', 'stats', 'utility']
 ```
