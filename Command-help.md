@@ -25,9 +25,8 @@
 
 `cat` - uses [random.cat](https://random.cat) to provide cat pics - usage: just run it
 
-
 `httpcat` - uses [http.cat](https://random.cat) to provide http code cat pics - usage: *`^httpcat <httpcode>`*
 
-`shibe` - uses [shibe.online](http://shibe.online) to provide shibe/dog pics - usage: just run it
+`dog` - uses [random.dog](https://random.dog) to provide shibe/dog pics - usage: just run it
 
 **Have any ideas for commands? File a issue or talk to me about it on Discord.**
