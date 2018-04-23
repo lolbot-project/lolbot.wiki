@@ -7,6 +7,10 @@ There are a few endpoints available for usage.
 
 *All endpoints return JSON payloads.*
 
+
+***
+
+
 `GET /api/stats` - `Public`
 
 This endpoint allows you to look up a few statistics of the bot itself.
@@ -19,6 +23,9 @@ Currently, it returns a payload like this:
     "shards": 1
 }
 ```
+
+***
+
 
 `GET /api/ping` - `Public`
 
