@@ -6,9 +6,6 @@ This wiki is for general things that you might want to know about lolbot. This w
 
 # Table of contents
 
-**Running your own personal lolbot instance:**
-- [Config Reference](https://github.com/tilda/lolbot/wiki/Config-Reference)
+**Custom stuff:**
 - [Owner checks](https://github.com/tilda/lolbot/wiki/Owner-checks)
 
-**General help:**
-- [Command help](https://github.com/tilda/lolbot/wiki/Command-help)
